@@ -1,5 +1,15 @@
 [
   {
+    "id": "art-2026-12-10-cert-fr",
+    "source": "CERT-FR",
+    "category": "Alertes & Vulnérabilités",
+    "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+    "date": "2026-12-10",
+    "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+    "full_text": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+    "impact_sisr": "Vérification des dépendances d'infrastructure, analyse des correctifs et application des recommandations du CERT-FR/ANSSI sur le parc d'entreprise."
+  },
+  {
     "id": "art-2026-12-09-cert-fr",
     "source": "CERT-FR",
     "category": "Alertes & Vulnérabilités",
